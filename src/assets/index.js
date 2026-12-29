@@ -1,3 +1,4 @@
+import vanta from "./company/vanta.svg";
 import logo from "./logo.svg";
 import backend from "./backend.png";
 import creator from "./creator.png";
@@ -100,4 +101,5 @@ export {
   jonathanWavell,
   hiddenProfile,
   AirSimProjectDemo,
+  vanta,
 };

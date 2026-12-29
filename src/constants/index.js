@@ -42,6 +42,7 @@ import {
   jonathanWavell,
   hiddenProfile,
   AirSimProjectDemo,
+  vanta,
 } from "../assets";
 
 export const navLinks = [
@@ -166,7 +167,7 @@ const experiences = [
     points: [
       "Conceived an efficient task routing solution leveraging optimal data structures, algorithms, and automation tools like Selenium and Java; streamlined workflows, reducing task turnaround time by 25% and enhancing team productivity.",
       "Built an intuitive frontend interface using React.js, enabling customers to submit tasks and labelers to manage workloads, impacting over 100,000 users.",
-      "Composed and executed over 500 detailed test cases across C++, Java, and Python to confirm code stability; ensured all features met defined quality standards resulting in zero regression issues during deployment.",
+      "Authored 100+ unit and integration tests across C++, Java, and Python, strengthening code quality through test coverage, API-aligned design patterns, and code reviews.",
     ],
   },
   {
@@ -213,6 +214,20 @@ const experiences = [
       "Developed an AI-powered assistant enabling GM fleet managers to access insights for their fleets via conversational queries, replacing manual SQL workflows; positioned as a scalable SaaS product projected to support 1M+ vehicles and generate $30M+ in annual revenue.",
       "Engineered a Python-based MLflow evaluation pipeline with a custom dataset and automated evaluation framework that triggers on every model deployment in Databricks, reducing end-to-end model evaluation time by 85%.",
       "Improved AI assistant accuracy by 50% on custom metrics (VES, soft-F1, EX) through prompt engineering, golden query validation, and optimizing data tables as part of iterative refinement in Databricks.",
+    ],
+  },
+  {
+    title: "Software Engineer",
+    company_name: "Vanta",
+    icon: vanta,
+    iconBg: "#383E56",
+    date: "Jun 2026 - Dec 2026",
+    points: [
+      "Shipped end-to-end features across the React and TypeScript front end and GraphQL back end, including onboarding UX, and resolved 15+ on-call production issues.",
+      "Developed production AI agent tools using Model Context Protocol (MCP), granular authorization, and automated evaluations, contributing to the launch of 30+ new AI tools for enterprise knowledge management.",
+      "Shipped secure public REST APIs with authenticated access controls using TypeScript, GraphQL, Redis, and Datadog monitoring.",
+      "Engineered a distributed MongoDB-to-Snowflake data pipeline using Debezium and change data capture (CDC), reducing analytical query latency by 60%.",
+      "Led weekly production LLM evaluations for Customer Trust AI agents on a platform serving 20,000+ customers.",
     ],
   },
 ];
