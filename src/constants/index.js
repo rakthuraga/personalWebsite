@@ -220,7 +220,7 @@ const experiences = [
     title: "Software Engineer",
     company_name: "Vanta",
     icon: vanta,
-    iconBg: "#383E56",
+    iconBg: "#E6DEDD",
     date: "Jun 2026 - Dec 2026",
     points: [
       "Shipped end-to-end features across the React and TypeScript front end and GraphQL back end, including onboarding UX, and resolved 15+ on-call production issues.",
