@@ -47,8 +47,17 @@ const About = () => {
         variants={fadeIn("", "", 0.1, 1)}
         className='mt-4 text-secondary text-[17px] max-w-3xl leading-[30px]'
       >
-        I'm a proficient software developer with extensive experience in Python, C++, Java, and JavaScript, and expertise in frameworks like React and Node.js. I am a dynamic, results-oriented Software Engineer with a proven track record of excellence, demonstrated by my successful development and implementation of impactful projects at five different companies.
-        Let's work together to bring your ideas to life!
+        I was most recently a software engineer at Vanta, where I shipped React, TypeScript and GraphQL features, public REST APIs, a MongoDB-to-Snowflake data pipeline, and AI agent tools built on the Model Context Protocol (MCP) with granular authorization and automated evaluations.
+        Before that I built an AI assistant for fleet managers at{" "}
+        <a
+          href='https://search-careers.gm.com/en/gm-life-stories/employee-stories/intern-spotlight-rakshith-thuraga-races-ahead-with-ai-at-gm/'
+          target='_blank'
+          rel='noreferrer'
+          className='text-white underline'
+        >
+          General Motors
+        </a>
+        , and interned at Scale AI and Rhoman Aerospace. I studied Applied and Computational Mathematics and Computer Science at USC. I work in C++, Python, TypeScript, JavaScript and Java, and I'm looking for my next software engineering role.
       </motion.p>
 
       <div className='mt-20 flex flex-wrap gap-10'>
