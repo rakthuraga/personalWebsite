@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rak-thuraga-website.vercel.app/sitemap.xml
